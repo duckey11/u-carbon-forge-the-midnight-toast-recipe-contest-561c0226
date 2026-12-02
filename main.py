@@ -9,7 +9,7 @@ RECIPE = (
     "Toast the bread until golden and crisp at the edges, about 2 minutes. "
     "Spread the peanut butter thick while the toast is still hot, until soft "
     "and glossy. Drizzle the honey in ribbons, then scatter the "
-    "chili flakes and sea salt. Bite in: crunchy outside, creamy and "
+    "chili flakes and sea salt. Bite in: crunchy outside, gooey and "
     "melting inside, sweet honey, warm chili heat, salty finish. "
     "Ready in 4 minutes, no pan needed."
 )
